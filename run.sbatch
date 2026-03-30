@@ -1,5 +1,5 @@
 #!/bin/bash
-#SBATCH --job-name=unet-train
+#SBATCH --job-name=unet-train-jimmy
 #SBATCH --output=logs/%x-%j.out
 #SBATCH --error=logs/%x-%j.err
 #SBATCH --partition=mesonet
@@ -13,8 +13,10 @@ set -euo pipefail
 
 # Variables locales (chemins adaptés a cet environnement)
 CONDA_ENV_PYTHON="${HOME}/.conda/envs/deep/bin/python"
-REPO_DIR="${HOME}/Document/Deep-Learning-TP"
+REPO_DIR="${HOME}/Document/CNN"
 
+cd "${REPO_DIR}"
+mkdir -p logs
 
 # Bloc d'execution personnalise: dataset local m26043 + hyperparametres entraines en batch.
 "${CONDA_ENV_PYTHON}" run.py

@@ -61,9 +61,9 @@ validation_data = GeoSet(validation_df, data_path, mask_path, 512)
 test_data = GeoSet(dev_df, data_path, mask_path, 512)
 
 # Création des dataloaders
-train_dataloader = DataLoader(training_data, batch_size=4, shuffle=True, num_workers=2)
-evaluation_dataloader = DataLoader(validation_data, batch_size=4, shuffle=False, num_workers=2)
-test_dataloader = DataLoader(test_data, batch_size=4, shuffle=False, num_workers=2)
+train_dataloader = DataLoader(training_data, batch_size=64, shuffle=True, num_workers=4)
+evaluation_dataloader = DataLoader(validation_data, batch_size=64, shuffle=False, num_workers=4)
+test_dataloader = DataLoader(test_data, batch_size=64, shuffle=False, num_workers=4)
 
 
 # === Parametre du GridSearch ===
