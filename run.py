@@ -1,6 +1,4 @@
 # Afin de développer et debugger votre module python vous povez utiliser ce notebook et les tests qui sont proposés.
-%load_ext autoreload
-%autoreload 2
 import torch
 import matplotlib.pyplot as plt
 import numpy as np
